@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 r"""
-学生フォーミュラ提出書類 匿名化ツール
+書類の匿名化ツール (doc-anonymizer)
 
   対象 : PDF / Excel(.xlsx .xlsm) / PowerPoint(.pptx) / Word(.docx) / テキスト(.txt .csv .md)
   使い方: anonymize.bat にフォルダをドラッグ&ドロップ（またはダブルクリックしてパスを入力）
@@ -527,7 +527,7 @@ def main():
         lines += [f"  {w}" for w in sorted(set(stat["warn"]))] + [""]
     if skipped:
         lines.append(f"■ コピーしなかったファイル（Thumbs.db など）: {len(skipped)} 件")
-    lines += ["", "※写真・図面画像の中の文字（ステッカー、手書き等）は消えていないので、公開前に目で確認すること。"]
+    lines += ["", "※写真・画像の中の文字（看板・ステッカー、手書き等）は消えていないので、公開前に目で確認すること。"]
     report = "\n".join(lines)
     os.makedirs(dst, exist_ok=True)
     with open(os.path.join(dst, "匿名化レポート.txt"), "w", encoding="utf-8") as f:

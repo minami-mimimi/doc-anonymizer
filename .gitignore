@@ -1,0 +1,49 @@
+# ===== 実名・ロゴが入るファイル（絶対にコミットしない） =====
+replace_list.txt
+remove_images/*
+!remove_images/.gitkeep
+replace_images/*
+!replace_images/.gitkeep
+取り出した画像/
+
+# ===== 秘密情報 =====
+.env
+.env.*
+env.*
+*.env
+*token*
+*secret*
+
+# ===== 匿名化の入力・出力（他チームの資料をうっかり入れない） =====
+*_匿名化/
+匿名化レポート*.txt
+*.part
+*.pdf
+*.xlsx
+*.xlsm
+*.xls
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.emf
+*.wmf
+*.zip
+
+# ===== Python / OS =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
